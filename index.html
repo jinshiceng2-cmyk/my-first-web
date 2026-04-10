@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .avatar {
+            display: block;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 3px solid #3498db;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            color: #2980b9;
+            margin-bottom: 10px;
+            border-left: 4px solid #3498db;
+            padding-left: 12px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .skills li {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            color: #95a5a6;
+            font-size: 0.8rem;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="avatar" src="myavatar.jpg" alt="我的头像">
+        <h1>你好，我是林小新</h1>
+        <div class="subtitle">前端开发爱好者 | 创意与代码的编织者</div>
+
+        <div class="section">
+            <h2>关于我</h2>
+            <p>喜欢将灵感转化为网页，享受用代码解决实际问题的过程。目前正在深入学习JavaScript和响应式设计，希望能做出更好用的产品。</p >
+        </div>
+
+        <div class="section">
+            <h2>技能树</h2>
+            <ul class="skills">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Vue.js</li>
+                <li>响应式布局</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>联系我</h2>
+            <p>📧 xiaoxin@example.com</p >
+            <a href=" " class="btn">查看我的作品</a >
+        </div>
+
+        <footer>
+            <p>© 2025 林小新 | 持续学习，不断创造</p >
+        </footer>
+    </div>
+
+    <script>
+        // 一个小小的交互示例：点击按钮提示
+        const btn = document.querySelector('.btn');
+        if (btn) {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('感谢关注！更多作品正在准备中～');
+            });
+        }
+    </script>
+</body>
+</html>
